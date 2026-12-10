@@ -104,9 +104,10 @@ green "0 findings".
 
 ## Free vs Pro
 
-Local, in-band scanning is free: the whole deterministic engine, any number of machines, including
-`python -m newscan` in your own CI. Pro covers what needs a listener on the public internet
-(out-of-band detection) plus packaged integrations like this action.
+Local in-band scanning through the browser console is free: the whole deterministic engine, on any
+number of machines. API, CLI, MCP and CI/CD automation require an active Pro license, including
+`python -m newscan` in your own CI and this action. Pro also covers out-of-band detection, which needs
+a listener on the public internet.
 
 ## Reporting a vulnerability
 
