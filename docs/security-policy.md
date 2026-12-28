@@ -1,4 +1,4 @@
-# Security policy
+# NewScan GitHub Action Security Policy
 
 How to report a vulnerability in this action or in the NewScan scanner.
 

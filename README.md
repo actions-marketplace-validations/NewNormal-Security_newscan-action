@@ -1,4 +1,4 @@
-# NewScan Security Scan — GitHub Action
+# NewScan GitHub Action
 
 Run a [NewScan](https://newnormalsecurity.com/newscan?utm_campaign=github) scan on every PR or
 deploy, get SARIF, fail the build on findings at or above a severity you choose. NewScan is the
@@ -24,6 +24,8 @@ finding before recording it; this action is the CI gate and requires **NewScan P
 
 Complete workflows in [`examples/`](examples/): [deploy gate](examples/security-gate.yml),
 [ephemeral service](examples/ephemeral-service.yml), [per-PR preview gate](examples/preview-gate.yml).
+
+Reference documentation is indexed in [`docs/README.md`](docs/README.md).
 
 `upload-sarif` needs code scanning enabled (free on public repos, GitHub Advanced Security on private
 ones). The examples keep the SARIF as an artifact regardless and mark the upload `continue-on-error`;
@@ -102,13 +104,14 @@ green "0 findings".
 
 ## Free vs Pro
 
-Local, in-band scanning is free: the whole deterministic engine, any number of machines, including
-`python -m newscan` in your own CI. Pro covers what needs a listener on the public internet
-(out-of-band detection) plus packaged integrations like this action.
+Local in-band scanning through the browser console is free: the whole deterministic engine, on any
+number of machines. API, CLI, MCP and CI/CD automation require an active Pro license, including
+`python -m newscan` in your own CI and this action. Pro also covers out-of-band detection, which needs
+a listener on the public internet.
 
 ## Reporting a vulnerability
 
-Don't open a public issue — see [docs/SECURITY.md](docs/SECURITY.md).
+Don't open a public issue — see the [NewScan GitHub Action security policy](docs/security-policy.md).
 
 ## License
 
